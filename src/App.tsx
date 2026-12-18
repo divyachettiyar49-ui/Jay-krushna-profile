@@ -3,7 +3,6 @@ import { CheckCircle2, X } from 'lucide-react';
 import { LayoutsPartOne } from './components/LayoutsPartOne';
 import { LayoutsPartTwo } from './components/LayoutsPartTwo';
 import { DimensionsHubAndDetail } from './components/PagesPrimary';
-import { SanatanFooter, SanatanHeader } from './components/SanatanHeaderFooter';
 import { LAYOUT_CHAPTERS } from './data/politicalDossier';
 import { DIMENSIONS_FULL, SANATAN_MEANING, type SitePageId } from './data/sanatanValleyData';
 
@@ -436,7 +435,6 @@ export default function App() {
   if (currentPage === 'dimensions' || currentPage === 'dimension-detail') {
     return (
       <div className="min-h-screen flex flex-col bg-[#FAF7F2] text-[#1C1917]">
-        <SanatanHeader currentPage={currentPage} onNavigate={handleNavigate} />
         <main className="flex-1">
           <DimensionsHubAndDetail
             mode={currentPage === 'dimensions' ? 'overview' : 'detail'}
@@ -445,7 +443,6 @@ export default function App() {
             onNavigate={handleNavigate}
           />
         </main>
-        <SanatanFooter onNavigate={handleNavigate} />
       </div>
     );
   }

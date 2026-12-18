@@ -624,7 +624,7 @@ export const LayoutsPartOne: React.FC<LayoutsPartOneProps> = ({
       {visibleLayouts.has('layout-1') && (
         <section
           id="layout-1"
-          className="relative min-h-screen bg-[#F7F3EA] border-b border-[#E2D9CB] overflow-hidden"
+          className="relative min-h-screen bg-[#FEFDFC] border-b border-[#E2D9CB] overflow-hidden"
         >
           <TopNavAndRail
             layoutId="layout-1"
@@ -632,24 +632,14 @@ export const LayoutsPartOne: React.FC<LayoutsPartOneProps> = ({
             onOpenPledge={onOpenPledge}
           />
 
-          {/* Subtle Dotted India Map Backdrop SVG matching Page 1 */}
-          <svg
+          <img
+            src="/assets/extracted/india_map.jpg"
+            alt=""
             aria-hidden="true"
-            viewBox="0 0 400 460"
-            className="hidden lg:block absolute left-[4%] top-3 w-[560px] h-[650px] opacity-20 pointer-events-none"
-          >
-            <defs>
-              <pattern id="india-dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
-                <circle cx="4" cy="4" r="2.2" fill="#D97706" />
-              </pattern>
-            </defs>
-            <path
-              d="M175 18 L215 36 L245 78 L280 120 L352 138 L372 178 L335 208 L292 204 L268 248 L228 310 L195 398 L175 438 L155 392 L128 308 L92 246 L35 215 L25 182 L75 148 L112 96 L145 48 Z"
-              fill="url(#india-dots)"
-            />
-          </svg>
+            className="pointer-events-none absolute left-0 top-1/2 z-0 hidden h-[90%] w-[min(48vw,620px)] -translate-y-1/2 object-contain opacity-20 mix-blend-multiply lg:block"
+          />
 
-          <div className="relative max-w-[1440px] mx-auto px-4 py-10 sm:px-8 lg:py-16 lg:pl-52">
+          <div className="relative z-10 max-w-[1440px] mx-auto px-4 py-10 sm:px-8 lg:py-16 lg:pl-52">
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Narrative Column */}
               <div className="lg:col-span-7 flex flex-col justify-between">

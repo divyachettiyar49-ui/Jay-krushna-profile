@@ -161,56 +161,11 @@ const GauSankalpDossier: React.FC<{
 
       <div
         role="region"
-        className="relative h-[calc(100dvh-64px)] min-h-[620px] overflow-hidden bg-[#762407] text-white"
+        className="relative h-[calc(100dvh-64px)] min-h-[620px] overflow-hidden bg-[#762407] bg-cover bg-center text-white"
         aria-label="Gau Sankalp interactive landscape"
+        style={{ backgroundImage: "url('/assets/extracted/backgroun.png')" }}
       >
         <div className="absolute inset-0">
-          <div className="absolute -inset-[16%] overflow-hidden bg-[#762407]">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 1600 900"
-              preserveAspectRatio="xMidYMid slice"
-              className="absolute inset-0 h-full w-full opacity-35"
-              fill="none"
-              stroke="#D79A65"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <g strokeWidth="2">
-                <path d="M0 170 C170 112 240 215 390 160 S610 102 760 158 1010 212 1170 154 1410 96 1600 157" />
-                <path d="M0 192 C170 134 240 237 390 182 S610 124 760 180 1010 234 1170 176 1410 118 1600 179" />
-                <path d="M0 215 C170 157 240 260 390 205 S610 147 760 203 1010 257 1170 199 1410 141 1600 202" />
-                <path d="M0 238 C170 180 240 283 390 228 S610 170 760 226 1010 280 1170 222 1410 164 1600 225" />
-                <path d="M0 432 C180 355 300 456 470 408 S730 332 900 390 1150 462 1320 398 1480 360 1600 388" />
-                <path d="M0 462 C180 385 300 486 470 438 S730 362 900 420 1150 492 1320 428 1480 390 1600 418" />
-                <path d="M0 492 C180 415 300 516 470 468 S730 392 900 450 1150 522 1320 458 1480 420 1600 448" />
-                <path d="M0 522 C180 445 300 546 470 498 S730 422 900 480 1150 552 1320 488 1480 450 1600 478" />
-                <path d="M0 650 C180 570 330 690 510 628 S800 548 970 622 1220 704 1400 632 1510 602 1600 620" />
-                <path d="M0 682 C180 602 330 722 510 660 S800 580 970 654 1220 736 1400 664 1510 634 1600 652" />
-                <path d="M0 714 C180 634 330 754 510 692 S800 612 970 686 1220 768 1400 696 1510 666 1600 684" />
-                <path d="M0 746 C180 666 330 786 510 724 S800 644 970 718 1220 800 1400 728 1510 698 1600 716" />
-                <path d="M120 328 C220 248 312 260 390 326 470 394 530 350 610 300 690 250 760 270 830 330" />
-                <path d="M170 348 C255 285 320 292 390 350 465 414 535 372 612 326 686 282 750 296 812 350" />
-                <path d="M220 370 C292 320 345 326 405 374 466 424 540 398 612 354 676 314 732 322 786 370" />
-                <path d="M1040 310 C1125 238 1200 250 1272 308 1345 366 1414 334 1485 286 1530 257 1570 262 1600 278" />
-                <path d="M1065 334 C1140 274 1204 282 1270 330 1342 382 1412 356 1482 310 1530 278 1570 284 1600 300" />
-              </g>
-              <g strokeWidth="3" opacity=".8">
-                <path d="M85 410 L85 345 L138 310 L191 345 L191 410 Z M75 345 L138 300 L202 345" />
-                <path d="M1270 500 L1270 448 L1320 415 L1370 448 L1370 500 Z M1260 448 L1320 405 L1380 448" />
-                <path d="M1420 510 L1420 457 L1472 425 L1524 457 L1524 510 Z M1410 457 L1472 415 L1534 457" />
-                <path d="M116 544 C116 516 151 516 151 544 M134 544 L134 564 M106 564 L160 564" />
-                <path d="M990 570 C990 542 1025 542 1025 570 M1008 570 L1008 590 M980 590 L1034 590" />
-                <path d="M400 580 C430 530 460 530 490 580 M418 580 C438 550 452 550 472 580 M445 580 L445 622" />
-                <path d="M1120 675 C1140 650 1162 650 1182 675 M1130 675 C1145 659 1158 659 1172 675 M1152 675 L1152 710" />
-                <path d="M220 610 C238 590 261 591 275 610 C259 625 238 627 220 610 Z M237 609 L255 609" />
-                <path d="M535 520 C551 502 573 503 588 520 C572 536 551 537 535 520 Z M551 519 L570 519" />
-                <path d="M1045 745 C1062 726 1084 727 1098 745 C1082 761 1062 762 1045 745 Z M1062 744 L1080 744" />
-                <path d="M1360 610 C1377 590 1398 591 1414 610 C1398 627 1377 627 1360 610 Z M1377 609 L1397 609" />
-              </g>
-            </svg>
-          </div>
-
           {GAU_CHAPTERS.map((item, index) => (
             <div
               key={item.title}
@@ -223,7 +178,7 @@ const GauSankalpDossier: React.FC<{
                 aria-pressed={chapter === index}
                 aria-controls={`gau-chapter-${index}`}
                 onClick={() => setChapter(chapter === index ? null : index)}
-                className={`group flex h-12 w-12 items-center justify-center rounded-full border-2 bg-[#FAF7F2] p-1 shadow-xl transition-transform hover:scale-110 ${
+                className={`group relative z-10 flex h-16 w-16 items-center justify-center rounded-full border-2 bg-[#FAF7F2] p-1 shadow-xl transition-transform hover:scale-110 sm:h-20 sm:w-20 ${
                   chapter === index
                     ? 'border-[#F59E0B] ring-4 ring-[#F59E0B]/40'
                     : index === 2
@@ -238,6 +193,10 @@ const GauSankalpDossier: React.FC<{
                   className="h-full w-full rounded-full object-cover"
                 />
               </button>
+              <span
+                aria-hidden="true"
+                className="absolute left-8 top-16 h-24 w-px bg-gradient-to-b from-[#FDE68A]/70 to-[#FDE68A]/10 sm:left-10 sm:top-20 sm:h-36"
+              />
               <article
                 id={`gau-chapter-${index}`}
                 className={`absolute top-1/2 z-40 w-56 -translate-y-1/2 rounded-xl border border-[#A34A22] bg-[#451704]/90 p-4 text-white shadow-2xl backdrop-blur-sm sm:w-64 ${
@@ -270,12 +229,12 @@ const GauSankalpDossier: React.FC<{
 
         </div>
 
-        <div className="dossier-fixed-content absolute left-5 top-20 z-30 w-[min(360px,calc(100%-2.5rem))] max-sm:w-[min(280px,calc(100%-2.5rem))] p-0 text-white sm:left-10 sm:top-24">
+        <div className="dossier-fixed-content absolute bottom-16 left-5 z-30 w-[min(360px,calc(100%-2.5rem))] p-0 text-white sm:bottom-24 sm:left-10 max-sm:w-[min(280px,calc(100%-2.5rem))]">
           <SafeMedia
             src="/assets/extracted/kamdhenu_medallion.jpg"
             alt="Traditional illustration of Gau Mata"
             fallbackTitle="Gau Mata"
-            className="h-20 w-20 rounded-full border-2 border-[#C2410C] object-cover"
+            className="h-36 w-36 rounded-full border-2 border-[#C2410C] object-cover sm:h-44 sm:w-44"
           />
           <h1 className="mt-4 font-display text-2xl font-bold text-white sm:text-4xl">
             GAU SANKALP
@@ -676,18 +635,21 @@ export const LayoutsPartTwo: React.FC<LayoutsPartTwoProps> = ({
                     </ul>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() =>
-                      onNavigateToSite
-                        ? onNavigateToSite('dimension-detail', activeDimension.id)
-                        : onJumpToLayout('layout-9')
-                    }
-                    className="px-3 py-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider bg-[#991B1B] text-white hover:bg-[#7F1D1D] rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1.5"
-                  >
-                    <span>Explore More</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  <div className="flex shrink-0 flex-col items-center gap-2 sm:items-end">
+                    <SafeMedia
+                      src="/assets/extracted/gujarat_img.jpg"
+                      alt="Map of Gujarat"
+                      fallbackTitle="Map of Gujarat"
+                      className="h-20 w-28 object-contain mix-blend-multiply sm:h-24 sm:w-32"
+                    />
+                    <button
+                      type="button"
+                      className="px-3 py-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider bg-[#991B1B] text-white hover:bg-[#7F1D1D] rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1.5"
+                    >
+                      <span>Explore More</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1069,7 +1031,7 @@ export const LayoutsPartTwo: React.FC<LayoutsPartTwoProps> = ({
       {visibleLayouts.has('layout-11') && (
         <section
           id="layout-11"
-          className="relative min-h-screen bg-[#FAF7F2] text-[#1C1917] overflow-hidden"
+          className="relative min-h-screen bg-[#FEFDFC] text-[#1C1917] overflow-hidden"
         >
           <TopNavAndRail
             layoutId="layout-11"
@@ -1077,31 +1039,14 @@ export const LayoutsPartTwo: React.FC<LayoutsPartTwoProps> = ({
             onOpenPledge={onOpenPledge}
           />
 
-          {/* Dotted India Map Backdrop SVG matching National Movement Identity */}
-          <svg
+          <img
+            src="/assets/extracted/india_map.jpg"
+            alt=""
             aria-hidden="true"
-            viewBox="0 0 400 460"
-            className="hidden lg:block absolute left-[6%] top-12 w-[480px] h-[540px] opacity-25 pointer-events-none"
-          >
-            <defs>
-              <pattern
-                id="national-india-dots"
-                x="0"
-                y="0"
-                width="11"
-                height="11"
-                patternUnits="userSpaceOnUse"
-              >
-                <circle cx="4" cy="4" r="2.2" fill="#D97706" />
-              </pattern>
-            </defs>
-            <path
-              d="M175 18 L215 36 L245 78 L280 120 L352 138 L372 178 L335 208 L292 204 L268 248 L228 310 L195 398 L175 438 L155 392 L128 308 L92 246 L35 215 L25 182 L75 148 L112 96 L145 48 Z"
-              fill="url(#national-india-dots)"
-            />
-          </svg>
+            className="pointer-events-none absolute left-0 top-1/2 z-0 hidden h-[90%] w-[min(48vw,620px)] -translate-y-1/2 object-contain opacity-20 mix-blend-multiply lg:block"
+          />
 
-          <div className="relative max-w-[1360px] mx-auto px-4 py-5 sm:px-8 lg:py-6">
+          <div className="relative z-10 max-w-[1360px] mx-auto px-4 py-5 sm:px-8 lg:py-6">
 
             <div className="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
               {/* Left Stage: National Call + 4 National Movement Pillars */}
